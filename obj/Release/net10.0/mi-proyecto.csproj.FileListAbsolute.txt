@@ -1,0 +1,14 @@
+D:\mi-proyecto-dotnet\bin\Release\net10.0\mi-proyecto.exe
+D:\mi-proyecto-dotnet\bin\Release\net10.0\mi-proyecto.deps.json
+D:\mi-proyecto-dotnet\bin\Release\net10.0\mi-proyecto.runtimeconfig.json
+D:\mi-proyecto-dotnet\bin\Release\net10.0\mi-proyecto.dll
+D:\mi-proyecto-dotnet\bin\Release\net10.0\mi-proyecto.pdb
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.GeneratedMSBuildEditorConfig.editorconfig
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.AssemblyInfoInputs.cache
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.AssemblyInfo.cs
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.csproj.CoreCompileInputs.cache
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.dll
+D:\mi-proyecto-dotnet\obj\Release\net10.0\refint\mi-proyecto.dll
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.pdb
+D:\mi-proyecto-dotnet\obj\Release\net10.0\mi-proyecto.genruntimeconfig.cache
+D:\mi-proyecto-dotnet\obj\Release\net10.0\ref\mi-proyecto.dll
